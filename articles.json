@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:32:39.684640+00:00",
+  "updated_at": "2026-11-29T07:06:31.083177+00:00",
   "articles": [
     {
       "source": "yakup",
@@ -5357,6 +5357,16 @@
       "pub_date": "Mon, 08 Oct 2007 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-11-23T07:20:07.113258+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드 \"세계적 기업으로 육성할 터\" - 데일리팜",
+      "summary": "유나이티드 \"세계적 기업으로 육성할 터\"&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BallZNWN4VEtzS1pOUHNzcUc0S0d3a2gtU2NYVGtxQzFsVFpFVUczNHk4MnJwM3p2WEdvUjhJcDBRWjN1ay1pSk00ekRyNjlz?oc=5",
+      "pub_date": "Mon, 08 Oct 2007 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-11-29T07:05:48.839339+00:00"
     },
     {
       "source": "dailypharm",
