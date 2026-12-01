@@ -1,15 +1,35 @@
 {
-  "updated_at": "2026-11-30T07:54:53.576440+00:00",
+  "updated_at": "2026-12-01T15:51:02.585907+00:00",
   "articles": [
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "한국유나이티드제약, 경희대 약대생 세종2공장 견학 진행 - 팜뉴스",
+      "summary": "한국유나이티드제약, 경희대 약대생 세종2공장 견학 진행&nbsp;&nbsp;팜뉴스",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308497",
+      "pub_date": "Tue, 01 Dec 2026 05:17:15 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-01T15:51:00.725172+00:00"
+    },
     {
       "source": "dailypharm",
       "label": "데일리팜",
-      "title": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보 - 데일리팜",
-      "summary": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보&nbsp;&nbsp;데일리팜",
-      "url": "https://m.dailypharm.com/user/news/344914",
-      "pub_date": "Mon, 23 Nov 2026 12:50:12 GMT",
+      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
+      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345232",
+      "pub_date": "Tue, 01 Dec 2026 04:56:27 GMT",
       "date_estimated": false,
-      "collected_at": "2026-11-23T07:20:07.113016+00:00"
+      "collected_at": "2026-12-01T15:50:21.549907+00:00"
+    },
+    {
+      "source": "yakup",
+      "label": "약업신문",
+      "title": "한국유나이티드제약, 경희대 약대생에 항암제·흡입제 첨단 제조현장 공개",
+      "summary": "",
+      "url": "https://www.yakup.com/news/index.html?mode=view&nid=335983",
+      "pub_date": "Tue, 01 Dec 2026 04:50:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-01T15:49:41.547877+00:00"
     },
     {
       "source": "yakup",
@@ -20,6 +40,16 @@
       "pub_date": "Mon, 23 Nov 2026 06:32:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-11-23T07:19:25.988191+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보 - 데일리팜",
+      "summary": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/344914",
+      "pub_date": "Mon, 23 Nov 2026 05:34:22 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-11-23T07:20:07.113016+00:00"
     },
     {
       "source": "pharmnews",
@@ -1088,6 +1118,16 @@
       "pub_date": "Thu, 26 Feb 2026 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-10-20T04:37:51.344800+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드제약, 경구형·장기 지속형 비만약 개발 - 데일리팜",
+      "summary": "유나이티드제약, 경구형·장기 지속형 비만약 개발&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nck54cXlpbFdJRjFYQTRQZ2NwRUFZUks4ZUN6OG4yQ3lQalpMS19VVng4Mm1mRW1UVXhqcDZTNVFNVnlBX2tiMDFSY3hQQkhT?oc=5",
+      "pub_date": "Thu, 26 Feb 2026 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-01T15:50:21.550062+00:00"
     },
     {
       "source": "dailypharm",
