@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-01T15:51:02.585907+00:00",
+  "updated_at": "2026-12-02T21:22:28.664311+00:00",
   "articles": [
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
+      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345232",
+      "pub_date": "Tue, 01 Dec 2026 18:31:04 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-01T15:50:21.549907+00:00"
+    },
     {
       "source": "pharmnews",
       "label": "팜뉴스",
@@ -10,16 +20,6 @@
       "pub_date": "Tue, 01 Dec 2026 05:17:15 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-01T15:51:00.725172+00:00"
-    },
-    {
-      "source": "dailypharm",
-      "label": "데일리팜",
-      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
-      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
-      "url": "https://www.dailypharm.com/user/news/345232",
-      "pub_date": "Tue, 01 Dec 2026 04:56:27 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-12-01T15:50:21.549907+00:00"
     },
     {
       "source": "yakup",
@@ -5067,6 +5067,16 @@
       "pub_date": "Tue, 23 Oct 2012 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-27T05:09:52.520739+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드, 지역주민 초청 '행복나눔 음악회' - 데일리팜",
+      "summary": "유나이티드, 지역주민 초청 '행복나눔 음악회'&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbFBMZXhNYkp6UVRkbVRsZVk5X3V4YkNVTHM0VE1KSF9uVWFlS25tWEtNYXp0cy05NHZXQTQ2aHZFeDg2RnFrUm1VMTRETzN5UWdYcmZn?oc=5",
+      "pub_date": "Wed, 26 Sep 2012 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-02T21:21:46.514654+00:00"
     },
     {
       "source": "pharmnews",
