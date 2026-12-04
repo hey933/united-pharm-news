@@ -1,15 +1,35 @@
 {
-  "updated_at": "2026-12-02T21:22:28.664311+00:00",
+  "updated_at": "2026-12-04T00:55:17.768674+00:00",
   "articles": [
     {
       "source": "dailypharm",
       "label": "데일리팜",
-      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
-      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
-      "url": "https://www.dailypharm.com/user/news/345232",
-      "pub_date": "Tue, 01 Dec 2026 18:31:04 GMT",
+      "title": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출 - 데일리팜",
+      "summary": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345337",
+      "pub_date": "Thu, 03 Dec 2026 22:29:55 GMT",
       "date_estimated": false,
-      "collected_at": "2026-12-01T15:50:21.549907+00:00"
+      "collected_at": "2026-12-04T00:54:34.131843+00:00"
+    },
+    {
+      "source": "yakup",
+      "label": "약업신문",
+      "title": "한국유나이티드제약, ‘라베듀오’ 이어 개량신약 5종 UAE 수출",
+      "summary": "",
+      "url": "https://www.yakup.com/news/index.html?mode=view&nid=336126",
+      "pub_date": "Thu, 03 Dec 2026 07:24:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-04T00:53:49.555942+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "한국유나이티드제약, 아랍에미리트(UAE)에 개량신약 5종 추가 수출 - 팜뉴스",
+      "summary": "한국유나이티드제약, 아랍에미리트(UAE)에 개량신약 5종 추가 수출&nbsp;&nbsp;팜뉴스",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308590",
+      "pub_date": "Thu, 03 Dec 2026 02:09:29 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-04T00:55:14.550079+00:00"
     },
     {
       "source": "pharmnews",
@@ -20,6 +40,16 @@
       "pub_date": "Tue, 01 Dec 2026 05:17:15 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-01T15:51:00.725172+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
+      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
+      "url": "https://dailypharm.com/user/news/345232",
+      "pub_date": "Tue, 01 Dec 2026 04:56:27 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-01T15:50:21.549907+00:00"
     },
     {
       "source": "yakup",
