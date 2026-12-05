@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-04T00:55:17.768674+00:00",
+  "updated_at": "2026-12-05T07:27:00.891573+00:00",
   "articles": [
-    {
-      "source": "dailypharm",
-      "label": "데일리팜",
-      "title": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출 - 데일리팜",
-      "summary": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출&nbsp;&nbsp;데일리팜",
-      "url": "https://www.dailypharm.com/user/news/345337",
-      "pub_date": "Thu, 03 Dec 2026 22:29:55 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-12-04T00:54:34.131843+00:00"
-    },
     {
       "source": "yakup",
       "label": "약업신문",
@@ -20,6 +10,16 @@
       "pub_date": "Thu, 03 Dec 2026 07:24:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-04T00:53:49.555942+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출 - 데일리팜",
+      "summary": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345337",
+      "pub_date": "Thu, 03 Dec 2026 06:26:22 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-04T00:54:34.131843+00:00"
     },
     {
       "source": "pharmnews",
@@ -62,6 +62,16 @@
       "collected_at": "2026-12-01T15:49:41.547877+00:00"
     },
     {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보 - 데일리팜",
+      "summary": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보&nbsp;&nbsp;데일리팜",
+      "url": "https://m.dailypharm.com/user/news/344914",
+      "pub_date": "Mon, 23 Nov 2026 12:50:12 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-11-23T07:20:07.113016+00:00"
+    },
+    {
       "source": "yakup",
       "label": "약업신문",
       "title": "한국유나이티드제약, ‘뉴부틴서방정’으로 베트남 소화기 시장 공략 가속화",
@@ -70,16 +80,6 @@
       "pub_date": "Mon, 23 Nov 2026 06:32:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-11-23T07:19:25.988191+00:00"
-    },
-    {
-      "source": "dailypharm",
-      "label": "데일리팜",
-      "title": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보 - 데일리팜",
-      "summary": "유나이티드제약, 뉴부틴 베트남서 순항…2029년까지 허가 확보&nbsp;&nbsp;데일리팜",
-      "url": "https://www.dailypharm.com/user/news/344914",
-      "pub_date": "Mon, 23 Nov 2026 05:34:22 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-11-23T07:20:07.113016+00:00"
     },
     {
       "source": "pharmnews",
@@ -6168,6 +6168,16 @@
     {
       "source": "dailypharm",
       "label": "데일리팜",
+      "title": "유나이티드제약, 이라크에 항암제 수출 - 데일리팜",
+      "summary": "유나이티드제약, 이라크에 항암제 수출&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZcmZXMXVOb1YtWm12bnhYUGhpVTF0YjlyZ01VRDZ0YVpIRm4zNVB2RVYtdGZtN25DbnIxRVVoTUtRaTZORWhEWFMwa3pWal9Vd2dj?oc=5",
+      "pub_date": "Thu, 16 May 2002 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-05T07:26:05.190982+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
       "title": "유나이티드 강덕영사장 칼럼 中연재방송 - 데일리팜",
       "summary": "유나이티드 강덕영사장 칼럼 中연재방송&nbsp;&nbsp;데일리팜",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MSVJKS2YySUF1aVRGRlIyYnd5WGo0Nm02eUotQ0pWMHZKMG1CcWdKNlJ4VmpydGw2M1U4LUVSNTM4SVpSRlZ3MUNocDBUTGtf?oc=5",
@@ -6234,6 +6244,16 @@
       "pub_date": "Wed, 20 Dec 2000 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-04T00:26:43.001091+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드, '알카펜' 세계화 방송광고 - 데일리팜",
+      "summary": "유나이티드, '알카펜' 세계화 방송광고&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CLXE4RUF6SlJqZTdvdHhRYmRLU2xHc0lnTVlGeXdvRzBVUll6UlNKaWJ2TTNyTzZ4ZURuTFE3SVpRaVVYMHYwdHpDYjNtN2UtaXJv?oc=5",
+      "pub_date": "Tue, 08 Feb 2000 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-05T07:26:05.190889+00:00"
     },
     {
       "source": "dailypharm",
