@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:27:00.891573+00:00",
+  "updated_at": "2026-12-06T07:13:55.027931+00:00",
   "articles": [
     {
       "source": "yakup",
@@ -72,6 +72,16 @@
       "collected_at": "2026-11-23T07:20:07.113016+00:00"
     },
     {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "한국유나이티드제약, 베트남 의료진 초청 '뉴부틴서방정' 제품설명회 개최 - 팜뉴스",
+      "summary": "한국유나이티드제약, 베트남 의료진 초청 '뉴부틴서방정' 제품설명회 개최&nbsp;&nbsp;팜뉴스",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308227",
+      "pub_date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-11-23T07:20:44.712888+00:00"
+    },
+    {
       "source": "yakup",
       "label": "약업신문",
       "title": "한국유나이티드제약, ‘뉴부틴서방정’으로 베트남 소화기 시장 공략 가속화",
@@ -82,22 +92,12 @@
       "collected_at": "2026-11-23T07:19:25.988191+00:00"
     },
     {
-      "source": "pharmnews",
-      "label": "팜뉴스",
-      "title": "한국유나이티드제약, 베트남 의료진 초청 '뉴부틴서방정' 제품설명회 개최 - 팜뉴스",
-      "summary": "한국유나이티드제약, 베트남 의료진 초청 '뉴부틴서방정' 제품설명회 개최&nbsp;&nbsp;팜뉴스",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308227",
-      "pub_date": "Mon, 23 Nov 2026 05:31:24 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-11-23T07:20:44.712888+00:00"
-    },
-    {
       "source": "dailypharm",
       "label": "데일리팜",
       "title": "강원호 유나이티드 대표, '약의 날' 동탑산업훈장 수훈 - 데일리팜",
       "summary": "강원호 유나이티드 대표, '약의 날' 동탑산업훈장 수훈&nbsp;&nbsp;데일리팜",
       "url": "https://www.dailypharm.com/user/news/344729",
-      "pub_date": "Wed, 18 Nov 2026 01:06:20 GMT",
+      "pub_date": "Wed, 18 Nov 2026 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-11-18T07:07:39.979440+00:00"
     },
@@ -3132,6 +3132,16 @@
     {
       "source": "dailypharm",
       "label": "데일리팜",
+      "title": "유나이티드제약, 한국-베트남 수교 30주년 가족음악회 - 데일리팜",
+      "summary": "유나이티드제약, 한국-베트남 수교 30주년 가족음악회&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UZ1BhN0E1MGU1a29lVFVJZ1lDbFJXSjBYdkVWWDlrbjN4eWxxSW43cTZWTm1KMkFaYTJSQ2YwamZiSGkyS19kb2R2dWd0UUFmeGt2Qg?oc=5",
+      "pub_date": "Tue, 18 Oct 2022 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-06T07:12:57.874092+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
       "title": "유나이티드제약, MRI 조영제 필리핀 수출 - 데일리팜",
       "summary": "유나이티드제약, MRI 조영제 필리핀 수출&nbsp;&nbsp;데일리팜",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KS3NJcFVScldXdXZzY1lPUWZqV29MMDJUYk5vRFRXZ01DLWx2X0QwNTgyM3R3SmY1dzVBTmgwOG9saHFMUGRCbkVkUFFVeWpULTVObw?oc=5",
@@ -4137,6 +4147,16 @@
       "pub_date": "Tue, 05 Mar 2019 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-10-04T05:40:56.880633+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "대웅-유나이티드, 모사프리드 특허분쟁 '2라운드' - 데일리팜",
+      "summary": "대웅-유나이티드, 모사프리드 특허분쟁 '2라운드'&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wREVOVjhKbnVKUmlXYUNTY3RjOWhOYUZ6MmFwY3M2SWpPNGN2eDhENVlBZFp6WDQ2U21FM0dzcDRha0RLcDUwWHZsSndKV2dSNjBMWExiU2RsSjZKMUZIak53X0dsVHVFME02STVITGE4TmZQVlBzNHBSUEk?oc=5",
+      "pub_date": "Mon, 14 Jan 2019 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-06T07:12:57.874361+00:00"
     },
     {
       "source": "dailypharm",
