@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T07:49:27.380631+00:00",
+  "updated_at": "2026-12-08T10:47:55.692888+00:00",
   "articles": [
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "기자들이 뽑은 올해의 홍보인…유나이티드 이정욱 팀장 - 데일리팜",
+      "summary": "기자들이 뽑은 올해의 홍보인…유나이티드 이정욱 팀장&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345473",
+      "pub_date": "Tue, 08 Dec 2026 00:55:40 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-08T10:46:56.755121+00:00"
+    },
+    {
+      "source": "yakup",
+      "label": "약업신문",
+      "title": "이정욱 한국유나이티드제약 홍보팀장, '제14회 올해의 베스트 PR상' 수상",
+      "summary": "",
+      "url": "https://www.yakup.com/news/index.html?mode=view&nid=336274",
+      "pub_date": "Mon, 07 Dec 2026 21:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-08T10:46:05.970346+00:00"
+    },
     {
       "source": "yakup",
       "label": "약업신문",
@@ -2998,6 +3018,16 @@
       "pub_date": "Wed, 11 Jan 2023 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-10-07T05:43:33.142048+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "유나이티드제약-서울대기술지주 합작기업 항암제 연구소기업 승인 - 팜뉴스",
+      "summary": "유나이티드제약-서울대기술지주 합작기업 항암제 연구소기업 승인&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85c1ZoR1pZLUpmLWVyOHphYWV2X2NKNnpWNTJQSVNJa1FrUXJidVdDYnlIOXk4ZHlubDVBa2pjZlUzeEg2WEN2cmk3MFFFZGJGMlVUS3NILXItdVhJWFduZk5XUkp0T2gxTHRDVw?oc=5",
+      "pub_date": "Tue, 10 Jan 2023 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-08T10:47:52.418400+00:00"
     },
     {
       "source": "pharmnews",
