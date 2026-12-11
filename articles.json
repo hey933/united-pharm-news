@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:16:12.701432+00:00",
+  "updated_at": "2026-12-11T14:52:37.889904+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -1298,6 +1298,16 @@
       "pub_date": "Mon, 09 Feb 2026 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-10-07T05:43:33.142061+00:00"
+    },
+    {
+      "source": "daum",
+      "label": "다음뉴스",
+      "title": "한국유나이티드제약, 항암제 UN 공급 확대 - Daum",
+      "summary": "한국유나이티드제약, 항암제 UN 공급 확대&nbsp;&nbsp;Daum",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4ZThvU1JXYUV5eXZpR05jTzRLY1k1T3UwNVU1Xy1sYmEyMzltZU56WTBFTzRUeGZZaUpYOWNGWHhUZWg2WExDTElRdUZBN0U?oc=5",
+      "pub_date": "Mon, 09 Feb 2026 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:36.386227+00:00"
     },
     {
       "source": "pharmnews",
@@ -3732,6 +3742,16 @@
     {
       "source": "dailypharm",
       "label": "데일리팜",
+      "title": "유나이티드, 600억 수출 비결 'cGMP급 세종공장' - 데일리팜",
+      "summary": "유나이티드, 600억 수출 비결 'cGMP급 세종공장'&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BMmZYVUdXUlVqUExuQ0FBNWgzcVlXWGMzV0JqMTItTjNyWFVtRGcyWnJkVnRuSWxqTFQ2MXpuSlVKOElyWjllNDBhalZpYlE?oc=5",
+      "pub_date": "Tue, 22 Jun 2021 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:51:36.762175+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
       "title": "유나이티드제약, 멕시코 수출 계약 '600억 규모' - 데일리팜",
       "summary": "유나이티드제약, 멕시코 수출 계약 '600억 규모'&nbsp;&nbsp;데일리팜",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LVEVWVm5TLUMyWU5mdlJGTWdYWk9Pc25wbzVkOWRhM0J1MVhDR2NBUjU1SnRwLVhWZGZCUkZfTGNpb1lQbVczLUFmWGlncEE?oc=5",
@@ -3937,6 +3957,16 @@
       "pub_date": "Thu, 30 Jul 2020 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-03T00:16:16.644577+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "[부고] 한국유나이티드제약 김태식 전무 빙모상 - 팜뉴스",
+      "summary": "[부고] 한국유나이티드제약 김태식 전무 빙모상&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5peUx0TndhMmx3c3EyTEVUa0h3SVRLalpLSDQwOTZNM29hLVVSTnpGdXVpcXhUTjlKYk5GSmFRSXlrZXN6QWJkZ3lBc18wOFdLbFdsOE5tLWhEd2oxbTA4TDZ1ODdTYjJ0MkF3?oc=5",
+      "pub_date": "Thu, 30 Jul 2020 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:34.053786+00:00"
     },
     {
       "source": "dailypharm",
@@ -4491,6 +4521,16 @@
     {
       "source": "pharmnews",
       "label": "팜뉴스",
+      "title": "유나이티드, 철원군 주민들과 김장나눔 행사 - 팜뉴스",
+      "summary": "유나이티드, 철원군 주민들과 김장나눔 행사&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rSktWXzkzeWl4ekdTRlJZb0NFSmx6aDNSQi1EWWppWEVLd3FmWlJwQUxUWVVfOS1QX0hZUVlYck9QN2xTMFAtUjF3THR4TG5pT0dkMFpDRFUzaEFMR3FSOHBpQXZrV0FmT0dZ?oc=5",
+      "pub_date": "Mon, 13 Nov 2017 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:34.053614+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
       "title": "유나이티드, 카자흐스탄인 초청 가족음악회 - 팜뉴스",
       "summary": "유나이티드, 카자흐스탄인 초청 가족음악회&nbsp;&nbsp;팜뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kZnpCckh5T0JZRzdmS19zZHZVMUF0cGp2WTJISHRDZDJWOUNOdlhORGYtTHJlbFE2X3U4U2ZuTUw0UGNKUkpnU3FHZGZEN1J4Vjl2Vl9GaDVINS0zOTV6RUxGRmFVQ2xSZTVv?oc=5",
@@ -4941,6 +4981,16 @@
     {
       "source": "pharmnews",
       "label": "팜뉴스",
+      "title": "유나이티드, ‘몽골 메디컬 로드쇼’ 개최 - 팜뉴스",
+      "summary": "유나이티드, ‘몽골 메디컬 로드쇼’ 개최&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZcWFzeDlRY1dwM1BTMFd2Y2tKcDVyZXJxSTJCaEVhU0VRMWdaeFhEV0tKdlE3Mmsyd2JwRHI2NHVMQXBpc1FoVmJNRlFNd0xfcGtoRUJ0dExwU0I4SVZvcHlSWjlSdk9SN2Yw?oc=5",
+      "pub_date": "Thu, 02 Jun 2016 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:34.053837+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
       "title": "한국유나이티드, 창립 29주년 기념식 개최 - 팜뉴스",
       "summary": "한국유나이티드, 창립 29주년 기념식 개최&nbsp;&nbsp;팜뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtMENPa3ZCT0hTOG1HLXdhSFRLNU5mUEZJWV8wdWxmajJROWNyMU1paGxWdkVFajEzdGIzMHFlR0l0anl4X2JmZVVObV9DOFljTzBES1FHVHd5M0d4TjlGZlZ5X0ZybVkzUFFF?oc=5",
@@ -5007,6 +5057,16 @@
       "pub_date": "Mon, 24 Aug 2015 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-16T00:24:55.343973+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "유나이티드, 약대생 산학협력 실무실습 성료 - 팜뉴스",
+      "summary": "유나이티드, 약대생 산학협력 실무실습 성료&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xOTAxenhwUzBaQkRnUEhmdjBDQWRHREJYTm9tTjFhaEJLa2FPaE1pMUJQTlRNWVYyTkUyRXg3eFo1THFaODhEd3d2RlpYRVY0T0xIcnZTMS1YNzFxR1FmNjRVbUhGaDNDYkNF?oc=5",
+      "pub_date": "Mon, 24 Aug 2015 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:34.053694+00:00"
     },
     {
       "source": "pharmnews",
@@ -5548,6 +5608,16 @@
       "collected_at": "2026-08-26T07:50:32.620188+00:00"
     },
     {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "유나이티드, 창립 20주년 기념 음악회 - 팜뉴스",
+      "summary": "유나이티드, 창립 20주년 기념 음악회&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cUxfM1U0ZVBLQVY5b0NrQ2hEUy1tUmYzUHEzbEVKWlh6TVBtSWh1SEdSVmNHT1U3QU5pOVRnWlc5OGluU1dqUEV4N2JmTXljMU9uRy1GTHNzZjFmaG15OFdQY1l4QnVGQ2dv?oc=5",
+      "pub_date": "Fri, 11 May 2007 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:34.053779+00:00"
+    },
+    {
       "source": "dailypharm",
       "label": "데일리팜",
       "title": "유나이티드, 당뇨·고지혈 복합제제 특허 - 데일리팜",
@@ -5686,6 +5756,16 @@
       "pub_date": "Mon, 07 Mar 2005 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-09T00:30:07.274353+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "유나이티드 '로딜정' - 팜뉴스",
+      "summary": "유나이티드 '로딜정'&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoay1feFNWTmRzTDEwR3NvNlAzbTRSSlhBc09VRFFzY1h6Y1kxRzlSbEFIZFpGaVJYX2psa0xDdVA3QnU1UmlNWmQ3ZDZzY0R0NHRzbl9qLWpiWXRCLXFIVVVFSkcxek95?oc=5",
+      "pub_date": "Thu, 02 Dec 2004 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-11T14:52:34.053827+00:00"
     },
     {
       "source": "pharmnews",
