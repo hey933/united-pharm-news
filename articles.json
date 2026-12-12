@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:52:37.889904+00:00",
+  "updated_at": "2026-12-12T14:39:56.911326+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -6294,6 +6294,16 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYVdQdG5IVGk4ZUpNSmtUXzVhUEt1eHB6eTA5VFZXV1ZtNEZfeEhsQUxoUEJJdmhXcGo1MHVCVkVEeGNsS1lMa3U2UnNwQXZu?oc=5",
       "pub_date": "Wed, 02 Oct 2002 07:00:00 GMT",
       "collected_at": "2026-08-26T07:50:32.620179+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "유나이티드, 지역 친화적 기업 앞장 - 팜뉴스",
+      "summary": "유나이티드, 지역 친화적 기업 앞장&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CWThnQmFzeDVvVkpJdDJfZTdoR2lwRDBCbk41WGtfUXVackJibGxnNVpnQjA3YUwweDE0WGdCZXB5OTdCSnVPS0NZY3QwdmJVbnJlU09vMnlzaGp3a3V6ODZZdXZzUDhRcFBr?oc=5",
+      "pub_date": "Thu, 19 Sep 2002 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-12T14:39:53.653563+00:00"
     },
     {
       "source": "dailypharm",
