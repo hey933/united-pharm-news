@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:39:56.911326+00:00",
+  "updated_at": "2026-12-13T13:09:31.582704+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -5247,6 +5247,16 @@
       "pub_date": "Wed, 26 Sep 2012 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-02T21:21:46.514654+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "한국유나이티드, ‘조선족어린이방송’ 후원 - 팜뉴스",
+      "summary": "한국유나이티드, ‘조선족어린이방송’ 후원&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OZTNtU0lCel9jZnMtUThQc2dON1JrMEl4REotcTRWaU5COWtmQjdPYktWcFJaMkxSaDB0M2ZiOElNNDVhdm1rZHliUFFhandpV2h3WGhWeEVtSUFJMk1MSkJlS0FPOFJjb3hr?oc=5",
+      "pub_date": "Mon, 17 Sep 2012 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-13T13:09:28.364437+00:00"
     },
     {
       "source": "pharmnews",
