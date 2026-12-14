@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:09:31.582704+00:00",
+  "updated_at": "2026-12-14T13:50:52.166135+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -4077,6 +4077,16 @@
       "pub_date": "Fri, 13 Dec 2019 08:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-10-31T05:20:07.258317+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드제약 '액시딘' NDMA 불검출 확인 - 데일리팜",
+      "summary": "유나이티드제약 '액시딘' NDMA 불검출 확인&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmRnZmOTZhc2xkQ3k4RzViQm5yUXluSUVCd18xZlVrV29aQjVPS0JoaHpMQmszZjRSVTUyUkEyUG84V2hJMVc5NlRjZEE5aUQzX1lYbA?oc=5",
+      "pub_date": "Mon, 28 Oct 2019 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-14T13:49:52.728471+00:00"
     },
     {
       "source": "pharmnews",
