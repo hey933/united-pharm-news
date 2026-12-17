@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:41:17.033781+00:00",
+  "updated_at": "2026-12-17T05:39:15.407482+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -52,6 +52,16 @@
       "collected_at": "2026-12-04T00:55:14.550079+00:00"
     },
     {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
+      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
+      "url": "https://new.dailypharm.com/user/news/345232",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-01T15:50:21.549907+00:00"
+    },
+    {
       "source": "pharmnews",
       "label": "팜뉴스",
       "title": "한국유나이티드제약, 경희대 약대생 세종2공장 견학 진행 - 팜뉴스",
@@ -60,16 +70,6 @@
       "pub_date": "Tue, 01 Dec 2026 05:17:15 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-01T15:51:00.725172+00:00"
-    },
-    {
-      "source": "dailypharm",
-      "label": "데일리팜",
-      "title": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시 - 데일리팜",
-      "summary": "한국유나이티드제약, 경희대 약대생 생산공장 견학 실시&nbsp;&nbsp;데일리팜",
-      "url": "https://dailypharm.com/user/news/345232",
-      "pub_date": "Tue, 01 Dec 2026 04:56:27 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-12-01T15:50:21.549907+00:00"
     },
     {
       "source": "yakup",
