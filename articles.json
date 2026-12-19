@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:01:03.044508+00:00",
+  "updated_at": "2026-12-19T04:55:47.181238+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -5057,6 +5057,16 @@
       "pub_date": "Mon, 04 Apr 2016 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-27T05:09:52.520959+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "유나이티드 ‘클란자CR정’ 중국 임상 착수 - 팜뉴스",
+      "summary": "유나이티드 ‘클란자CR정’ 중국 임상 착수&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bk9EMndoNlF6Z3ZEazZLVG1IQ1U0REMxTE1rZUFOR2xreWxfR1Zxbm5aVnhPZkJPbnoxMGdBUEFMWTVEek4zOFdTYVBoWEgxNUhKTmd2OFdTdUY0a1hERGpQVkVMeUVBYktB?oc=5",
+      "pub_date": "Wed, 03 Feb 2016 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-19T04:55:43.984711+00:00"
     },
     {
       "source": "dailypharm",
