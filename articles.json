@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:44:59.386065+00:00",
+  "updated_at": "2026-12-21T05:16:06.341200+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -22,6 +22,16 @@
       "collected_at": "2026-12-08T10:46:05.970346+00:00"
     },
     {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출 - 데일리팜",
+      "summary": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출&nbsp;&nbsp;데일리팜",
+      "url": "https://www.dailypharm.com/user/news/345337",
+      "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-04T00:54:34.131843+00:00"
+    },
+    {
       "source": "yakup",
       "label": "약업신문",
       "title": "한국유나이티드제약, ‘라베듀오’ 이어 개량신약 5종 UAE 수출",
@@ -30,16 +40,6 @@
       "pub_date": "Thu, 03 Dec 2026 07:24:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-04T00:53:49.555942+00:00"
-    },
-    {
-      "source": "dailypharm",
-      "label": "데일리팜",
-      "title": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출 - 데일리팜",
-      "summary": "한국유나이티드제약, UAE에 개량신약 5종 추가 수출&nbsp;&nbsp;데일리팜",
-      "url": "https://www.dailypharm.com/user/news/345337",
-      "pub_date": "Thu, 03 Dec 2026 06:26:22 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-12-04T00:54:34.131843+00:00"
     },
     {
       "source": "pharmnews",
