@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:16:06.341200+00:00",
+  "updated_at": "2026-12-22T06:32:31.493169+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -5327,6 +5327,16 @@
       "pub_date": "Thu, 14 Jun 2012 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-04T00:26:43.001215+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "연구시설서 원료약 제조한 유나이티드 행정처분 - 데일리팜",
+      "summary": "연구시설서 원료약 제조한 유나이티드 행정처분&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HUkpodkt5MFNCbzFZeFFwMkw4dHRCd0RlY2tEaUxOb0VjM094WEdJWEFqNDB5RHV6U0xZcTZ0S0ZVbEYtZFVPUzE3ZGFuMFVmVnZB?oc=5",
+      "pub_date": "Fri, 10 Feb 2012 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-22T06:31:37.735423+00:00"
     },
     {
       "source": "pharmnews",
