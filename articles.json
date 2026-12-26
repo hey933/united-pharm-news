@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:43:33.274413+00:00",
+  "updated_at": "2026-12-26T05:39:09.031625+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -32,6 +32,16 @@
       "collected_at": "2026-12-04T00:54:34.131843+00:00"
     },
     {
+      "source": "pharmnews",
+      "label": "팜뉴스",
+      "title": "한국유나이티드제약, 아랍에미리트(UAE)에 개량신약 5종 추가 수출 - 팜뉴스",
+      "summary": "한국유나이티드제약, 아랍에미리트(UAE)에 개량신약 5종 추가 수출&nbsp;&nbsp;팜뉴스",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308590",
+      "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-04T00:55:14.550079+00:00"
+    },
+    {
       "source": "yakup",
       "label": "약업신문",
       "title": "한국유나이티드제약, ‘라베듀오’ 이어 개량신약 5종 UAE 수출",
@@ -40,16 +50,6 @@
       "pub_date": "Thu, 03 Dec 2026 07:24:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-04T00:53:49.555942+00:00"
-    },
-    {
-      "source": "pharmnews",
-      "label": "팜뉴스",
-      "title": "한국유나이티드제약, 아랍에미리트(UAE)에 개량신약 5종 추가 수출 - 팜뉴스",
-      "summary": "한국유나이티드제약, 아랍에미리트(UAE)에 개량신약 5종 추가 수출&nbsp;&nbsp;팜뉴스",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308590",
-      "pub_date": "Thu, 03 Dec 2026 02:09:29 GMT",
-      "date_estimated": false,
-      "collected_at": "2026-12-04T00:55:14.550079+00:00"
     },
     {
       "source": "dailypharm",
@@ -6474,6 +6474,16 @@
       "pub_date": "Thu, 16 May 2002 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-12-05T07:26:05.190982+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드, 오그멕스 듀오 이벤트 실시 - 데일리팜",
+      "summary": "유나이티드, 오그멕스 듀오 이벤트 실시&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNzZ1dFBKRV9qQ1lWOGdiRFpjaC1YX3VLeGRZaGloZUFZUFZYakR3cHVHb3BoUkgxdW1CQWM0WnhjckNJMEtaR2Y0LTdDdThEYmtzRl9nOWIyNDZoZUE?oc=5",
+      "pub_date": "Thu, 21 Mar 2002 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-26T05:38:10.158397+00:00"
     },
     {
       "source": "dailypharm",
