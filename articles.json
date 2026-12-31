@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:59:46.834560+00:00",
+  "updated_at": "2026-12-31T06:00:57.199989+00:00",
   "articles": [
     {
       "source": "dailypharm",
@@ -5491,6 +5491,16 @@
     {
       "source": "pharmnews",
       "label": "팜뉴스",
+      "title": "한국유나이티드제약 승진인사 - 팜뉴스",
+      "summary": "한국유나이티드제약 승진인사&nbsp;&nbsp;팜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kLUNteHNZaGZmYVJEVWNtV1BYdmdBSnZfa1VWeDNHSzVDRTdFZG14SEhSUXNPbmFqMjBLVUlfYmJsUnh0WExrOGZnenp4RU1Qc0dNV1RnQUNCc3M3MHR4RWpoa3lBQkxYSkpn?oc=5",
+      "pub_date": "Tue, 03 May 2011 07:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-31T06:00:54.030126+00:00"
+    },
+    {
+      "source": "pharmnews",
+      "label": "팜뉴스",
       "title": "유나이티드제약 김태식 전무 ‘산업포장’ - 팜뉴스",
       "summary": "유나이티드제약 김태식 전무 ‘산업포장’&nbsp;&nbsp;팜뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nRUlJbzN4TmhCemgwdkdzb205UlNOeHVaYXdkR0YzQjlyTG9hZUxMX05MNnFsTEdscXlOVWZkdTdYMDY2QmpiVTV0OVFsb2lpQUlMVnBLU3d5ZFRlTWpQNUdHLXlTV1JkSXEw?oc=5",
@@ -5587,6 +5597,16 @@
       "pub_date": "Wed, 16 Jun 2010 07:00:00 GMT",
       "date_estimated": false,
       "collected_at": "2026-09-09T00:30:48.602165+00:00"
+    },
+    {
+      "source": "dailypharm",
+      "label": "데일리팜",
+      "title": "유나이티드, 아이티 돕기 릴레이 공연 협찬 - 데일리팜",
+      "summary": "유나이티드, 아이티 돕기 릴레이 공연 협찬&nbsp;&nbsp;데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xdmQ3Y3hleUZDLTJGWTdvYXFpRWtsWExoMXViOGpseWF1SDFrSWg1YzBnYWEyMGVzazFDQmhtLWZfZFF0d1RUMnljUEl6N0FBclFUa3VR?oc=5",
+      "pub_date": "Mon, 08 Feb 2010 08:00:00 GMT",
+      "date_estimated": false,
+      "collected_at": "2026-12-31T05:59:58.581815+00:00"
     },
     {
       "source": "dailypharm",
